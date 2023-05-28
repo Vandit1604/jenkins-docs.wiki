@@ -1,0 +1,157 @@
+== Project Plan
+
+=== Goals and Project Objectives
+
+==== Goals
+The primary goals of this project are to migrate from Awestruct to Antora and Gatsby. After the migration we will have Versioned Documentation for Users and Improved Jenkins.io site which we will build with Gatsby.
+
+==== Objectives
+To achieve the goals mentioned above, we have outlined the following objectives:
+
+* Migrate documentation to Antora for Versioning (docs.jenkins.io): We will build the Jenkins User Documentation using Antora which provides out-of-the-box versioning solutions, making it versioned for Users of Jenkins.
+* Migrate rest of the site to Gatsby: We will transition the rest of the site that was not built with Antora to the Gatsby , improving the overall UX and UI.
+
+
+=== Success Metrics
+
+To measure the success of this project, we have defined the following success metrics:
+
+* Midterm + Final: We will evaluate the progress and achievements at both the midterm and final stages of the project.
+* User/Developer Documentation + Blog + Rest of jenkins.io: The success of the project will be assessed by the successful migration and if possible improvement of the user and developer documentation, blog section, and other relevant areas of the jenkins.io website.
+* 1st milestone – docs.jenkins.io: The first and most urgent milestone as stated by Mark is to establish a versioned documentation platform (docs.jenkins.io) providing versioned documentation for Jenkins Users. The existing plugins and stories already follow a similar structure suitable for a static site, which provides a foundation for the migration.
+
+NOTE: Once the first milestone is achieved, we will file a ticket with the Jenkins Infrastructure team to inform them about the completion of the milestone and the readiness for deployment.
+
+=== Stakeholders and Roles
+
+==== Stakeholders
+The success of this project relies on the collaboration and engagement of the following stakeholders:
+
+* Jenkins community: As the primary user base, their feedback and involvement are crucial for the success of the migration and improvement efforts.
+* Jenkins Infra team: They play a vital role in providing technical support, hosting infrastructure, and ensuring the smooth functioning of the migrated jenkins.io website.
+
+==== Roles
+The project involves various roles with distinct responsibilities:
+
+* Authors: They are content contributors who create and update the documentation and also write blog posts.
+* Readers: End users who rely on the documentation and blog posts to understand and utilise Jenkins effectively.
+* Code Contributors: Developers who contribute to the Jenkins, While contributing to Jenkins having an understanding of how Jenkins actually works is important.
+* Maintainers: Individuals who maintain the core of Jenkins and Maintainers who help in maintaining Jenkins plugins.
+
+
+=== Scope and Resources Available
+
+==== Scope
+The scope of the project may vary depending on the progress made. It could involve one or more of the following:
+
+* Versioned documentation
+* Versioned documentation + blog
+* Complete migration of the entire website
+
+==== Resources Available
+To accomplish the project objectives, the following resources are available:
+
+* Antora: An open-source platform that will facilitate the migration of documentation and support versioning.
+* Gatsby: An open-source framework that will enable us to migrate the rest of the site.
+* Hosting of subdomains by Infra: The Jenkins Infrastructure team will provide support for hosting the necessary subdomains. We can open a ticket to request the setup of these subdomains and acquire the required hosting resources.
+
+=== Milestones & Deliverables and Project Dependencies
+
+==== Milestones & Deliverables
+The project milestones and deliverables will align with the proposal draft. However, the timeline may require revision based on the project's progress and evolving requirements.
+= Project Timeline
+
+[cols="2,4"]
+|===
+|Weeks |Tasks
+
+|Weeks 1 & 2
+[May 29 - June 10]
+|* Create a new branch and add content, playbook, and UI bundle according to the structure Antora follows.
+
+* Work on UI Bundle - 1 - 2 weeks
+
+* Create the required Antora structure (Playbook (site.yml), ROOT and sub-modules (user-handbook, developer documentation, tutorials, etc.). Time's saved by cloning Antora Component Template project. (Partially completed, will need to be 
+checked.)
+
+* Update the playbook according to the project.
+
+* Take the existing modules and convert them into Antora modules.
+
+* Setup a new navigation structure (side nav) for each of the modules.
+
+* Check if there is a plugin for automating this
+
+|Weeks 3 & 4
+[June 11 - June 24]
+| * Work on UI Bundle (Contd.)
+
+* Fix up image links to follow Antora-syntax (image:images/ -> "images:")
+
+* Remove section anchors, as they're not required.
+
+* Move static files to the Antora assets directory and update requisite links.
+
+* Convert the layout from `.haml` to layout in Antora.
+
+* Fix any corrupted or un-migrated/converted content.
+
+|Weeks 5 & 6
+[25 June - 13 July]
+|Midterm Evaluation is from July 10 to July 14
+
+* By this time, the jenkins.io made with Antora will be ready for presentation and I will prepare for the presentation and 
+make PPTs for the evaluation.
+
+* Setup a Makefile with the base tasks (install, clean, pdf, html, link-checker)
+
+* Check if redirects are required
+
+* Check for broken and corrupted links
+
+* Algolia Search Integration in Antora Site
+
+|Weeks 7 & 8
+[14 July - 28 July]
+|* Update the Makefile install target to install all dependencies node, nvm, and npm.
+
+* Set up Gatsby project
+
+|Weeks 9 & 10
+[29 July - 13 August]
+|* Customize landing page and layout of the blog pages
+
+* Querying data with GraphQL
+
+|Weeks 11 & 12
+[13 August - 28 August]
+|* Complete Integration process and CI/CD build using Makefile (Suggested by mentors during review)
+
+|Final Coding Period for Standard Route (Aug 21 - Aug 28)
+|* The project will be successfully completed by this time. After its completion, I want to finish any remaining formalities from the GSoC or Jenkins sides. The code would be available in Github Repositories, and a functional new jenkins.io site with a new URL would be live.
+|===
+
+==== Project Dependencies
+The successful execution of this project depends on the following factors:
+
+* Hosting of new subdomain: The setup of the new subdomain for the migrated documentation and blog will be dependent on having a functional drop-in site available.
+
+* Preview site for progress evaluation: We aim to have a preview site available to assess the progress made during the migration process and gather feedback from stakeholders.
+
+* Assistance from Gavin Mogan: We will require the support of Gavin Mogan to set up the necessary infrastructure for the project, ensuring a smooth transition and deployment.
+
+=== Timeline & Schedule
+
+The project timeline and schedule will complement the defined milestones and deliverables. It is recommended to utilize tools such as Gantt charts, Trello, or JIRA to create a detailed timeline, outlining the tasks, dependencies, and their respective timelines.
+
+=== Communication Plan
+
+To ensure effective communication throughout the project, we have established the following communication channels:
+
+* Gitter: Daily conversations and discussions can take place on Gitter, primarily focusing on urgent matters and immediate collaboration.
+
+* Email: More formal communications and announcements related to the project can be conducted via email.
+
+* Wiki: The project's wiki page will serve as a central hub for managing timelines, documenting progress, and tracking updates.
+
+* Zoom: Weekly meetings will be scheduled on Zoom to provide an opportunity for the team to discuss the project's overall status, address challenges, and plan future steps.
