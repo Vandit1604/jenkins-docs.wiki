@@ -74,7 +74,7 @@ The project milestones and deliverables will align with the proposal draft. Howe
 [May 29 - June 10]
 |* Create a new branch and add content, playbook, and UI bundle according to the structure Antora follows.
 
-* Work on UI Bundle - 1 - 2 weeks
+* Work on UI Bundle for documentation - 1 - 2 weeks
 
 * Create the required Antora structure (Playbook (site.yml), ROOT and sub-modules (user-handbook, developer documentation, tutorials, etc.). Time's saved by cloning Antora Component Template project. (Partially completed, will need to be 
 checked.)
@@ -83,13 +83,13 @@ checked.)
 
 * Take the existing modules and convert them into Antora modules.
 
-* Setup a new navigation structure (side nav) for each of the modules.
-
-* Check if there is a plugin for automating this
+* Setup a new navigation structure (side nav) for each of the modules.(Time taking)(Check if there is a plugin for automating this)
 
 |Weeks 3 & 4
 [June 11 - June 24]
 | * Work on UI Bundle (Contd.)
+
+* Algolia Search Integration in Antora Site
 
 * Fix up image links to follow Antora-syntax (image:images/ -> "images:")
 
@@ -105,7 +105,7 @@ checked.)
 [25 June - 13 July]
 |Midterm Evaluation is from July 10 to July 14
 
-* By this time, the jenkins.io made with Antora will be ready for presentation and I will prepare for the presentation and 
+* By this time, the docs.jenkins.io made with Antora will be ready for presentation and I will prepare for the presentation and 
 make PPTs for the evaluation.
 
 * Setup a Makefile with the base tasks (install, clean, pdf, html, link-checker)
@@ -113,8 +113,6 @@ make PPTs for the evaluation.
 * Check if redirects are required
 
 * Check for broken and corrupted links
-
-* Algolia Search Integration in Antora Site
 
 |Weeks 7 & 8
 [14 July - 28 July]
