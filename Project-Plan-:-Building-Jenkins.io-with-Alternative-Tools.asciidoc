@@ -3,9 +3,11 @@
 === Goals and Project Objectives
 
 ==== Goals
+
 The primary goals of this project are to migrate from Awestruct to Antora and Gatsby. After the migration we will have Versioned Documentation for Users and Improved Jenkins.io site which we will build with Gatsby.
 
 ==== Objectives
+
 To achieve the goals mentioned above, we have outlined the following objectives:
 
 * Migrate documentation to Antora for Versioning (docs.jenkins.io): We will build the Jenkins User Documentation using Antora which provides out-of-the-box versioning solutions, making it versioned for Users of Jenkins.
@@ -14,23 +16,25 @@ To achieve the goals mentioned above, we have outlined the following objectives:
 
 === Success Metrics
 
-To measure the success of this project, we have defined the following success metrics:
+To measure the success of this project, we have defined the following success metrics according to 3 very different perspectives:
 
 * Midterm + Final: We will evaluate the progress and achievements at both the midterm and final stages of the project.
 * User/Developer Documentation + Blog + Rest of jenkins.io: The success of the project will be assessed by the successful migration and if possible improvement of the user and developer documentation, blog section, and other relevant areas of the jenkins.io website.
 * 1st milestone – docs.jenkins.io: The first and most urgent milestone as stated by Mark is to establish a versioned documentation platform (docs.jenkins.io) providing versioned documentation for Jenkins Users. The existing plugins and stories already follow a similar structure suitable for a static site, which provides a foundation for the migration.
 
-NOTE: Once the first milestone is achieved, we will file a ticket with the Jenkins Infrastructure team to inform them about the completion of the milestone and the readiness for deployment.
+NOTE: Once the first milestone is achieved to a certain extent, we will file a ticket with the Jenkins Infras team to inform them about the completion of the milestone and the readiness for deployment.
 
 === Stakeholders and Roles
 
 ==== Stakeholders
+
 The success of this project relies on the collaboration and engagement of the following stakeholders:
 
 * Jenkins community: As the primary user base, their feedback and involvement are crucial for the success of the migration and improvement efforts.
 * Jenkins Infra team: They play a vital role in providing technical support, hosting infrastructure, and ensuring the smooth functioning of the migrated jenkins.io website.
 
 ==== Roles
+
 The project involves various roles with distinct responsibilities:
 
 * Authors: They are content contributors who create and update the documentation and also write blog posts.
@@ -38,10 +42,10 @@ The project involves various roles with distinct responsibilities:
 * Code Contributors: Developers who contribute to the Jenkins, While contributing to Jenkins having an understanding of how Jenkins actually works is important.
 * Maintainers: Individuals who maintain the core of Jenkins and Maintainers who help in maintaining Jenkins plugins.
 
-
 === Scope and Resources Available
 
 ==== Scope
+
 The scope of the project may vary depending on the progress made. It could involve one or more of the following:
 
 * Versioned documentation
@@ -58,6 +62,7 @@ To accomplish the project objectives, the following resources are available:
 === Milestones & Deliverables and Project Dependencies
 
 ==== Milestones & Deliverables
+
 The project milestones and deliverables will align with the proposal draft. However, the timeline may require revision based on the project's progress and evolving requirements.
 = Project Timeline
 
@@ -132,13 +137,14 @@ make PPTs for the evaluation.
 |===
 
 ==== Project Dependencies
+
 The successful execution of this project depends on the following factors:
 
 * Hosting of new subdomain: The setup of the new subdomain for the migrated documentation and blog will be dependent on having a functional drop-in site available.
 
 * Preview site for progress evaluation: We aim to have a preview site available to assess the progress made during the migration process and gather feedback from stakeholders.
 
-* Assistance from Gavin Mogan: We will require the support of Gavin Mogan to set up the necessary infrastructure for the project, ensuring a smooth transition and deployment.
+* Assistance from Gavin Mogan: We will require the support of Gavin Mogan and/or the Jenkins Infra team to set up the necessary infrastructure for the project, ensuring a smooth transition and deployment.
 
 === Timeline & Schedule
 
