@@ -152,9 +152,11 @@ The project timeline and schedule will complement the defined milestones and del
 
 To ensure effective communication throughout the project, we have established the following communication channels:
 
-* Gitter: Daily conversations and discussions can take place on Gitter, primarily focusing on urgent matters and immediate collaboration.
+* https://matrix.to/#/#jenkinsci_gsoc-2023-building-jenkinsio:matrix.org[Gitter]: Daily conversations and discussions can take place on Gitter, primarily focusing on urgent matters and immediate collaboration.
 
-* Email: More formal communications and announcements related to the project can be conducted via email.
+* https://groups.google.com/g/jenkinsci-dev/c/3nL5uNJl16I/m/fPqGzfRlBwAJ[Google Groups]: More formal communications and announcements related to the project can be conducted via email.
+
+* https://docs.google.com/document/d/1ZLauV_lKQFB5SJn--TJqVftKwhzeepB-dUfhS0ldfa8/edit?pli=1#heading=h.eyj539xrguz8[Meeting Notes]: Meeting Notes for tracking weekly progress.
 
 * Wiki: The project's wiki page will serve as a central hub for managing timelines, documenting progress, and tracking updates.
 
